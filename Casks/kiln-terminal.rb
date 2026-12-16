@@ -1,9 +1,9 @@
 cask "kiln-terminal" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.6"
-  sha256 arm:   "bfb01d83da87653260dd8268b5046ea0ed6c1cee4ce87c0d8fbaa030c32eaab7",
-         intel: "4ccf1d78cbfb44f2008c940cce63bbb8d74bee1fe41b7271eeb1760686187468"
+  version "0.1.7"
+  sha256 arm:   "85d68498e28cacda0e8ac1dfcd07ce784159e580c0a83ce5d0e1a2996d209f5e",
+         intel: "2de45e582526b714f296f7cace3762e39d8406ab4d914bba18af4a789e8727e0"
 
   url "https://github.com/elvisfernandesofficial/kiln-term/releases/download/v#{version}/Kiln.Terminal_#{version}_#{arch}.dmg",
       verified: "github.com/elvisfernandesofficial/kiln-term/"
